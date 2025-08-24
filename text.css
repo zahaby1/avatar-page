@@ -1,0 +1,81 @@
+*{
+    font-family: sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    color: aliceblue;
+}
+.content{
+background-image: linear-gradient(to right, #01022de7 30%, #00000088),url(images/download.webp);
+    height: 100vh;
+   background-size: cover;
+   background-position: center;
+}
+.content:hover{
+    background-image: linear-gradient(to right, #01022de7 30%, transparent),url(images/download.webp);
+    
+}
+.head{
+    display: flex;
+    
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+.head p{
+    font-size: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.head ul{
+    display: flex;
+    list-style: none;
+    width: 60%;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.head ul li a{
+    text-decoration: none;
+    transition: .5s;
+    text-align: center;
+
+}
+
+.head ul li a:hover{
+    border-bottom: 5px solid white;
+}
+.info{
+    align-items: center;
+    width: 50%;
+    margin-top: 50px;
+  
+    padding: 50px;
+  
+}
+.info h2{
+    font-size: 100px;
+    margin: 10px;
+    padding: 5px 10px;
+    text-transform: uppercase;
+}
+.info p{
+    letter-spacing: 3px;
+    padding: 20px 15px;
+    width: 450px;
+}
+.info button{
+    margin: 0 15px;
+    font-size: 30px;
+    padding: 6px 10px;
+    border-radius: 5px;
+    color: black;
+    height: 50px;
+    width: 150px;
+    transition: .5s;
+}
+.info button:hover{
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    cursor: pointer;
+}
